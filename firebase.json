@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"myapp-c9a7e","appId":"1:845592174798:android:42cc351bd83b0c978ab09f","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"myapp-c9a7e","configurations":{"android":"1:845592174798:android:42cc351bd83b0c978ab09f","web":"1:845592174798:web:ea982b48198f6b478ab09f"}}}}}}
